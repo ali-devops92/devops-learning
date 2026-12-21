@@ -6,10 +6,10 @@ My first Practical DevOps learning Project
 
 ##Skill
 
--Linux
--Git
--Github
--Github CLi
+- Linux
+- Git
+- Github
+- Github CLi
 
 ## Goal
 
