@@ -8,8 +8,8 @@ jobs:
    hello:
 runs-on: ubuntu-latest
 
-    steps:
-      -name: Print Welcome
+ steps:
+        -name: Print Welcome
          run: echo "hello "
        -name: Shoe RS Name
         run: echo " My RS Name Is $GIT"
