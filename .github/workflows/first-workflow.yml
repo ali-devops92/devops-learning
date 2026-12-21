@@ -6,8 +6,8 @@ on:
          - master
 jobs:
    hello:
-   runs-on: ubuntu-latest
-   steps:
+    runs-on: ubuntu-latest
+    steps:
         - name: Print Welcome
           run: echo "hello "
         - name: Shoe RS Name
