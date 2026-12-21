@@ -1,15 +1,15 @@
 name: My First Github action
 
 on:
-push:
-branches:
-- master
+   push:
+     branches:
+        -master
 jobs:
-hello:
+   hello:
 runs-on: ubuntu-latest
 
-steps:
- -name: Print Welcome
- run: echo "hello"
- -name: Shoe RS Name
- run: echo" My RS Name Is $GIT"
+    steps:
+      -name: Print Welcome
+         run: echo "hello "
+       -name: Shoe RS Name
+        run: echo " My RS Name Is $GIT"
