@@ -1,0 +1,14 @@
+name:My Git
+on:
+push:
+branches:
+- master
+jobs:
+hello:
+runs-on: ubuntu latest
+
+steps:
+-name: Welcome
+echo: Hello
+
+
