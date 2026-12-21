@@ -9,6 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
         - name: Print Welcome
-          run: echo "hello "
+          run: echo "Hello! My First DevOps automation "
         - name: Shoe RS Name
-          run: echo " My RS Name Is $GIT"
+          run: echo " My repository is $GITHUB_REPOSITORY"
