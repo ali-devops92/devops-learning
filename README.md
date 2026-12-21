@@ -4,7 +4,7 @@
 
 My first Practical DevOps learning Project
 
-##Skill
+## Skill
 
 - Linux
 - Git
